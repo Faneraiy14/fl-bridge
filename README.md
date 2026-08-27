@@ -1,18 +1,21 @@
-# FL Bridge — релізи
+# FL Bridge — releases
 
-Цей репозиторій містить **тільки зібраний `FLBridge.jar`**. Вихідного коду тут немає.
+*[Українською](README.uk.md)*
 
-## Що це
+This repository contains **only the built `FLBridge.jar`**. There's no source code here.
 
-FL Bridge — точка входу мод-лоадера FL Loader. Він підміняє звичайний запуск
-Minecraft: піднімає власний class loader, підключає моди й лише потім віддає
-керування грі.
+## What it is
 
-Завантажувати вручну не потрібно — [FL Launcher](https://github.com/Faneraiy14/fl-launcher)
-сам бере `FLBridge.jar` з останнього релізу, кладе його в `fl-bridge/` у своїй
-папці й оновлює, коли виходить новіша версія.
+FL Bridge is the entry point of the FL Loader mod loader. It replaces the
+normal Minecraft launch: it spins up its own class loader, hooks in mods,
+and only then hands control over to the game.
 
-## Версії
+No need to download it manually — [FL Launcher](https://github.com/Faneraiy14/fl-launcher)
+grabs `FLBridge.jar` from the latest release itself, puts it in `fl-bridge/`
+within its own folder, and updates it whenever a newer version comes out.
 
-Тег релізу відповідає версії моста (наприклад `v3.0.3`). Лаунчер зберігає
-встановлену версію у `version.txt` поруч із `.jar` і звіряє її з останнім релізом.
+## Versions
+
+The release tag matches the bridge's version (e.g. `v3.0.3`). The launcher
+stores the installed version in `version.txt` next to the `.jar` and checks
+it against the latest release.
