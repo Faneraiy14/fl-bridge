@@ -2,7 +2,10 @@
 
 *[Українською](README.uk.md)*
 
-This repository contains **only the built `FLBridge.jar`**. There's no source code here.
+This repository contains **only the built `FLBridge.jar`** (a release may also carry the
+`FLCore.jar` and `FLCosmetics.jar` core mods built alongside it). There's no source code here.
+
+Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.
 
 ## What it is
 

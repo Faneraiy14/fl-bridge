@@ -2,7 +2,10 @@
 
 *[English](README.md)*
 
-Цей репозиторій містить **тільки зібраний `FLBridge.jar`**. Вихідного коду тут немає.
+Цей репозиторій містить **тільки зібраний `FLBridge.jar`** (у релізі можуть лежати ще
+core-моди `FLCore.jar` і `FLCosmetics.jar`, зібрані разом із ним). Вихідного коду тут немає.
+
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
 
 ## Що це
 
